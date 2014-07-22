@@ -1,4 +1,7 @@
 # Ideas
+## Delayed Startup
+This program starts and after a while it loads other programs at different times.
+Also passes the correct arguments.
 
 ## File Backup
 Form to customise compression settings and toggle compression.
